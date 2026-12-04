@@ -74,8 +74,6 @@ Computer Science undergraduate at the **Federal University of Technology – Par
 
 ### 📬 Let's connect
 
-### 📬 Let's connect
-
 <div>
   <a href="https://gabfarmarcondes.github.io/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio">
