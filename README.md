@@ -43,7 +43,7 @@ Computer Science undergraduate at the **Federal University of Technology – Par
 ---
 
 ### 🚀 Featured Projects
-
+- **[Cross-Dataset Sleeping Staging](https://github.com/gabfarmarcondes/cross-dataset-sleep-staging)** — Systematic benchmark of unsupervised domain adaptation (DANN, ADAST) for cross-dataset sleep stage classification from single-channel EEG. Undergraduate thesis, UTFPR.
 - **[Detecting-Burnout-via-EEG](https://github.com/gabfarmarcondes/Detecting-Burnout-via-EEG)** — End-to-end mental workload detection from EEG: few-shot learning evaluated subject-independently, Grad-CAM explainability, and real-time inference served with FastAPI and Docker.
 - **[Motor-Imagery-BCI](https://github.com/gabfarmarcondes/Motor-Imagery-BCI)** — Four-class motor imagery BCI on BCI Competition IV 2a, comparing a classical CSP + LDA pipeline with EEGNet in PyTorch, plus a real-time 2D game demo.
 - **[Sleep Stage Classification – ISRUC-Sleep III](https://github.com/gabfarmarcondes/Automatic-Classification-Sleep-Stage-ISRUC-SLEEP_III)** — Single-channel EEG sleep staging: 15 hand-crafted features benchmarked under [ESQUEMA CORRETO] (71.8% macro-F1).
